@@ -1,3 +1,1 @@
---bug report--
-
-<a name="foo">stuff</a>
+# Welcome to the guildHouse Wiki
